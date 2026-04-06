@@ -1,0 +1,5 @@
+configuration:
+  http://dataspecer.com/resources/local/git-remote-configuration:
+    publicationBranch: publication-branchdc
+    exportFormat: yaml
+    exportVersion: 1
